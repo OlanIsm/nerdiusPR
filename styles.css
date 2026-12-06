@@ -500,6 +500,26 @@ button:focus-visible,
   transition: background 160ms, transform 140ms var(--ease), border-color 160ms;
 }
 
+.report-row:not(:has(.test-icon)) {
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding-left: 16px;
+}
+
+[data-report-back] {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--accent-deep);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+
 .test-icon {
   display: grid;
   width: 50px;

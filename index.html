@@ -1,58 +1,83 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Arsip pengujian performa API Nerdius untuk Software Metrics &amp; Quality Assurance.">
+  <meta name="theme-color" content="#1d0e42">
+  <meta name="description" content="Nerdius API performance testing archive for Software Metrics &amp; Quality Assurance.">
   <title>Nerdius Performance Test</title>
+  <link rel="preload" as="image" href="assets/nerdius_title.png" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
   <script defer src="results.js"></script>
   <script defer src="reports.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#hasil">Langsung ke hasil</a>
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Loading Nerdius assets">
+    <div class="loader-card">
+      <div class="loader-logo" id="loader-logo" style="--progress: 0%;">
+        <img class="loader-logo-gray" src="assets/nerdius_title.png" alt="Nerdius" decoding="sync" fetchpriority="high">
+        <img class="loader-logo-color" src="assets/nerdius_title.png" alt="" aria-hidden="true" decoding="sync" fetchpriority="high">
+      </div>
+      <div class="loader-meta">
+        <span class="loader-text" id="loader-text">Loading assets...</span>
+        <span class="loader-percent" id="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#results">Skip to results</a>
+
   <header class="topbar shell">
-    <a class="brand" href="./" aria-label="Nerdius, halaman utama">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 16h4l3-8 4 12 3-7h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Nerdius<span> / SMQA</span>
+    <a class="brand" href="./" aria-label="Nerdius, home">
+      <img class="brand-logo" src="assets/nerdius_title.png" alt="Nerdius">
+      <span class="brand-tag">SMQA</span>
     </a>
     <a class="download" href="laporan-nerdius-apa.pdf" download>
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Unduh draft laporan</span>
+      <img class="download-icon" src="assets/icon/pdf.webp" alt="" aria-hidden="true">
+      <span>Download Draft</span>
     </a>
   </header>
-  <main class="shell">
-    <section class="hero" aria-labelledby="judul">
-      <div class="hero-copy">
-        <h1 id="judul">Nerdius<br>Performance Test</h1>
-        <p>Buka dashboard k6 untuk melihat hasil pengujian API Nerdius. Hasil After muncul setelah pengujian selesai.</p>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="parallax" id="parallax" aria-hidden="true">
+        <div class="parallax-layer" data-speed="4" style="background-image: url('assets/volcanoes%20parallax/compressed/1.webp')"></div>
+        <div class="parallax-layer" data-speed="10" style="background-image: url('assets/volcanoes%20parallax/compressed/2.webp')"></div>
+        <div class="parallax-layer" data-speed="18" style="background-image: url('assets/volcanoes%20parallax/compressed/3.webp')"></div>
+        <div class="parallax-layer" data-speed="24" style="background-image: url('assets/volcanoes%20parallax/compressed/4.webp')"></div>
+        <div class="parallax-layer" data-speed="32" style="background-image: url('assets/volcanoes%20parallax/compressed/5.webp')"></div>
+        <div class="parallax-layer" data-speed="40" style="background-image: url('assets/volcanoes%20parallax/compressed/6.webp')"></div>
+        <div class="parallax-layer" data-speed="52" style="background-image: url('assets/volcanoes%20parallax/compressed/7.webp')"></div>
+        <div class="parallax-layer" data-speed="68" style="background-image: url('assets/volcanoes%20parallax/compressed/8.webp')"></div>
+        <div class="parallax-layer" data-speed="92" style="background-image: url('assets/volcanoes%20parallax/compressed/9.webp')"></div>
+        <div class="parallax-layer" data-speed="115" style="background-image: url('assets/volcanoes%20parallax/compressed/10.webp')"></div>
       </div>
-      <figure class="profile">
-        <figcaption><strong>Profil Spike</strong><span>Target pemain virtual</span></figcaption>
-        <div class="plot" role="img" aria-label="Spike dari 500 ke 2.000 pemain virtual selama satu menit, lalu turun kembali ke 500.">
-          <div class="plot-labels" aria-hidden="true"><span>2.000</span><span>1.500</span><span>1.000</span><span>500</span><span>0</span></div>
-          <svg class="plot-line" viewBox="0 0 320 128" preserveAspectRatio="none" aria-hidden="true">
-            <defs><linearGradient id="plot-shade" x2="0" y2="1"><stop stop-color="#6d59e8" stop-opacity=".24"/><stop offset="1" stop-color="#6d59e8" stop-opacity=".015"/></linearGradient></defs>
-            <path class="plot-area" d="M0 128 16 96H80L85.3 0H117.3L122.7 96H296L320 128Z" fill="url(#plot-shade)"/>
-            <path class="plot-stroke" d="M0 128 16 96H80L85.3 0H117.3L122.7 96H296L320 128" pathLength="1" fill="none" stroke="#5b46d7" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-inner shell">
+        <div class="hero-copy">
+          <span class="hero-kicker">API Load &amp; Stress Report</span>
+          <h1 id="hero-title">Nerdius<br>Performance Test</h1>
+          <p>Open the k6 dashboard to inspect Nerdius API test results. After-optimization reports appear once testing is complete.</p>
         </div>
-        <div class="plot-time" aria-hidden="true"><span>0 menit</span><span>10 menit</span></div>
-      </figure>
+        <div class="hero-actor" aria-hidden="true">
+          <canvas id="mc-walk" width="384" height="384"></canvas>
+        </div>
+      </div>
     </section>
-    <section class="results" id="hasil" aria-labelledby="hasil-title">
+
+    <section class="results shell" id="results" aria-labelledby="results-title">
       <div class="results-heading">
-        <h2 id="hasil-title">Hasil pengujian</h2>
+        <h2 id="results-title">Test Results</h2>
         <fieldset class="segmented">
-          <legend class="visually-hidden">Versi pengujian</legend>
+          <legend class="visually-hidden">Test version</legend>
           <label><input type="radio" name="version" value="before" checked><span>Before</span></label>
           <label><input type="radio" name="version" value="after"><span>After</span></label>
         </fieldset>
       </div>
       <p class="status" id="version-status" aria-live="polite"></p>
-      <ul class="report-list" id="report-list" aria-label="Laporan pengujian"></ul>
-      <noscript><p>Aktifkan JavaScript untuk memilih versi dan membuka laporan.</p></noscript>
+      <ul class="report-list" id="report-list" aria-label="Performance test reports"></ul>
+      <noscript><p>Enable JavaScript to switch versions and open reports.</p></noscript>
     </section>
   </main>
 </body>

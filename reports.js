@@ -133,7 +133,11 @@ async function initLoaderAndHero() {
   );
   const avatarUrls = tests.map((t) => t.avatar);
   const spriteUrl = "assets/character/mc-walk/spritesheet.webp";
-  const uiUrls = ["assets/icon/pdf.webp"];
+  const uiUrls = [
+    "assets/icon/pdf.webp",
+    "assets/icon/Plank%20bar.webp",
+    "assets/icon/header%20plank.webp"
+  ];
 
   const allAssets = [...parallaxUrls, spriteUrl, ...avatarUrls, ...uiUrls];
   const totalTasks = allAssets.length + 1; // +1 for document.fonts.ready

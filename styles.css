@@ -216,9 +216,11 @@ button:focus-visible,
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  min-height: 64px;
-  padding-block: 8px;
+  gap: 10px;
+  min-height: 70px;
+  margin-block: 8px;
+  padding: 10px 20px;
+  background: url("assets/icon/Plank%20bar.webp") center / 100% 100% no-repeat;
 }
 
 .brand,
@@ -226,7 +228,7 @@ button:focus-visible,
   display: inline-flex;
   align-items: center;
   text-decoration: none;
-  min-height: 44px;
+  min-height: 42px;
 }
 
 .brand {
@@ -235,21 +237,11 @@ button:focus-visible,
 }
 
 .brand-logo {
-  height: 34px;
+  height: 36px;
   width: auto;
   display: block;
   object-fit: contain;
-}
-
-.brand-tag {
-  padding: 3px 8px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-family: "Rubik", sans-serif;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
+  filter: drop-shadow(0 2px 5px rgba(24, 10, 2, 0.45));
 }
 
 .download {
@@ -403,14 +395,18 @@ button:focus-visible,
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  min-height: 74px;
+  padding: 12px 20px;
+  background: url("assets/icon/header%20plank.webp") center / 100% 100% no-repeat;
 }
 
 .results h2 {
   margin: 0;
   font-family: "Rubik", sans-serif;
-  font-size: clamp(1.35rem, 3.5vw, 1.85rem);
+  font-size: clamp(1.2rem, 3.5vw, 1.75rem);
   letter-spacing: -0.02em;
-  color: var(--accent-deep);
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(38, 16, 4, 0.72);
 }
 
 .segmented {
@@ -646,11 +642,17 @@ a.report-row:active {
   }
 
   .topbar {
-    min-height: 76px;
+    min-height: 82px;
+    padding: 12px 28px;
+  }
+
+  .results-heading {
+    min-height: 86px;
+    padding: 14px 28px;
   }
 
   .brand-logo {
-    height: 40px;
+    height: 44px;
   }
 
   .report-list {
@@ -660,8 +662,12 @@ a.report-row:active {
 }
 
 @media (max-width: 359px) {
-  .brand-tag {
-    display: none;
+  .topbar {
+    padding: 8px 14px;
+  }
+
+  .results-heading {
+    padding: 10px 14px;
   }
 
   .download {

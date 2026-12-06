@@ -415,9 +415,10 @@ button:focus-visible,
   min-inline-size: 0;
   margin: 0;
   padding: 4px;
-  border: 1px solid var(--line);
+  border: 1px solid #2b1204;
   border-radius: 13px;
-  background: #e9e0fb;
+  background: #4b230b;
+  box-shadow: inset 0 2px 5px rgba(24, 9, 2, 0.45);
 }
 
 .segmented::before {
@@ -426,8 +427,8 @@ button:focus-visible,
   inset: 4px auto 4px 4px;
   width: calc(50% - 4px);
   border-radius: 9px;
-  background: #ffffff;
-  box-shadow: 0 2px 6px rgba(40, 32, 71, 0.14);
+  background: #e2b274;
+  box-shadow: 0 2px 6px rgba(34, 14, 4, 0.35);
   transition: transform 230ms var(--ease);
 }
 
@@ -453,14 +454,16 @@ button:focus-visible,
   padding-inline: 12px;
   place-items: center;
   border-radius: 9px;
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.85);
   font-weight: 700;
   font-size: 0.88rem;
+  text-shadow: 0 1px 2px rgba(40, 16, 4, 0.45);
   transition: color 180ms;
 }
 
 .segmented input:checked + span {
-  color: #4620a8;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(68, 28, 6, 0.65);
 }
 
 .status {

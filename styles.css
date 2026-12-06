@@ -308,6 +308,11 @@ button:focus-visible,
   will-change: auto;
 }
 
+.parallax-foreground {
+  z-index: 3;
+  pointer-events: none;
+}
+
 .hero-scrim {
   position: absolute;
   inset: 0;

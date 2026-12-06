@@ -42,6 +42,10 @@ window.nerdiusReports = {
       "url": "reports/calibrated/after-soak.html",
       "format": "dashboard"
     },
+    "spike": {
+      "url": "reports/calibrated/after-spike.html",
+      "format": "dashboard"
+    },
     "stress": {
       "url": "reports/calibrated/after-stress.html",
       "format": "collection"

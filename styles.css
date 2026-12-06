@@ -162,6 +162,16 @@ button:focus-visible,
   aspect-ratio: 16 / 9;
   display: grid;
   place-items: center;
+  border-radius: 999px;
+}
+
+.loader-logo::before {
+  content: "";
+  position: absolute;
+  inset: -14%;
+  border-radius: 999px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(168, 122, 255, 0.32) 0%, rgba(124, 77, 255, 0.12) 48%, transparent 72%);
+  pointer-events: none;
 }
 
 .loader-logo img {
@@ -172,6 +182,8 @@ button:focus-visible,
   object-fit: contain;
   pointer-events: none;
   user-select: none;
+  -webkit-mask-image: radial-gradient(ellipse 92% 88% at 50% 50%, #000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 88% at 50% 50%, #000 72%, transparent 100%);
 }
 
 .loader-logo-gray {
@@ -180,7 +192,6 @@ button:focus-visible,
 
 .loader-logo-color {
   clip-path: inset(0 calc(100% - var(--progress, 0%)) 0 0);
-  filter: drop-shadow(0 6px 22px rgba(173, 126, 255, 0.52));
 }
 
 .loader-meta {
@@ -255,10 +266,11 @@ button:focus-visible,
 }
 
 .download-icon {
-  width: 20px;
-  height: 20px;
+  width: 28px;
+  height: 28px;
   object-fit: contain;
   flex: none;
+  transform: scale(1.12);
 }
 
 /* Hero Section with Volcano Parallax */
@@ -287,6 +299,13 @@ button:focus-visible,
   background-position: 0 100%;
   background-size: auto 100%;
   will-change: background-position;
+}
+
+.parallax-static {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  will-change: auto;
 }
 
 .hero-scrim {

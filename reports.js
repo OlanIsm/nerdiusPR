@@ -231,6 +231,7 @@ function startHeroMotion(spriteImg) {
     // Scroll layers to the right (+x) so MC (flipped left) appears to walk left
     for (const layer of layers) {
       const speed = Number(layer.dataset.speed) || 0;
+      if (!speed) continue;
       const posX = (elapsedSec * speed) % 2048;
       layer.style.backgroundPosition = `${posX.toFixed(1)}px 100%`;
     }

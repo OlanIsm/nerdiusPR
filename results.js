@@ -34,6 +34,10 @@ window.nerdiusReports = {
       "url": "reports/calibrated/after-floor.html",
       "format": "dashboard"
     },
+    "load": {
+      "url": "reports/calibrated/after-load.html",
+      "format": "dashboard"
+    },
     "soak": {
       "url": "reports/calibrated/after-soak.html",
       "format": "dashboard"

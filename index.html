@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Arsip pengujian performa API Nerdius untuk Software Metrics &amp; Quality Assurance.">
+  <title>Nerdius Performance Test</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="results.js"></script>
+  <script defer src="reports.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#hasil">Langsung ke hasil</a>
+  <header class="topbar shell">
+    <a class="brand" href="./" aria-label="Nerdius, halaman utama">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 16h4l3-8 4 12 3-7h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Nerdius<span> / SMQA</span>
+    </a>
+    <a class="download" href="laporan-nerdius-apa.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Unduh draft laporan</span>
+    </a>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="judul">
+      <div class="hero-copy">
+        <h1 id="judul">Nerdius<br>Performance Test</h1>
+        <p>Buka dashboard k6 untuk melihat hasil pengujian API Nerdius. Hasil After muncul setelah pengujian selesai.</p>
+      </div>
+      <figure class="profile">
+        <figcaption><strong>Profil Spike</strong><span>Target pemain virtual</span></figcaption>
+        <div class="plot" role="img" aria-label="Spike dari 500 ke 2.000 pemain virtual selama satu menit, lalu turun kembali ke 500.">
+          <div class="plot-labels" aria-hidden="true"><span>2.000</span><span>1.500</span><span>1.000</span><span>500</span><span>0</span></div>
+          <svg class="plot-line" viewBox="0 0 320 128" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="plot-shade" x2="0" y2="1"><stop stop-color="#6d59e8" stop-opacity=".24"/><stop offset="1" stop-color="#6d59e8" stop-opacity=".015"/></linearGradient></defs>
+            <path class="plot-area" d="M0 128 16 96H80L85.3 0H117.3L122.7 96H296L320 128Z" fill="url(#plot-shade)"/>
+            <path class="plot-stroke" d="M0 128 16 96H80L85.3 0H117.3L122.7 96H296L320 128" pathLength="1" fill="none" stroke="#5b46d7" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="plot-time" aria-hidden="true"><span>0 menit</span><span>10 menit</span></div>
+      </figure>
+    </section>
+    <section class="results" id="hasil" aria-labelledby="hasil-title">
+      <div class="results-heading">
+        <h2 id="hasil-title">Hasil pengujian</h2>
+        <fieldset class="segmented">
+          <legend class="visually-hidden">Versi pengujian</legend>
+          <label><input type="radio" name="version" value="before" checked><span>Before</span></label>
+          <label><input type="radio" name="version" value="after"><span>After</span></label>
+        </fieldset>
+      </div>
+      <p class="status" id="version-status" aria-live="polite"></p>
+      <ul class="report-list" id="report-list" aria-label="Laporan pengujian"></ul>
+      <noscript><p>Aktifkan JavaScript untuk memilih versi dan membuka laporan.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>

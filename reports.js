@@ -135,7 +135,6 @@ async function initLoaderAndHero() {
   const spriteUrl = "assets/character/mc-walk/spritesheet.webp";
   const uiUrls = [
     "assets/icon/pdf.webp",
-    "assets/icon/Plank%20bar.webp",
     "assets/icon/header%20plank.webp"
   ];
 

@@ -216,11 +216,9 @@ button:focus-visible,
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  min-height: 70px;
-  margin-block: 8px;
-  padding: 10px 20px;
-  background: url("assets/icon/Plank%20bar.webp") center / 100% 100% no-repeat;
+  gap: 12px;
+  min-height: 72px;
+  padding-block: 10px;
 }
 
 .brand,
@@ -228,7 +226,7 @@ button:focus-visible,
   display: inline-flex;
   align-items: center;
   text-decoration: none;
-  min-height: 42px;
+  min-height: 44px;
 }
 
 .brand {
@@ -237,11 +235,11 @@ button:focus-visible,
 }
 
 .brand-logo {
-  height: 36px;
+  height: 48px;
   width: auto;
   display: block;
   object-fit: contain;
-  filter: drop-shadow(0 2px 5px rgba(24, 10, 2, 0.45));
+  filter: drop-shadow(0 2px 6px rgba(74, 36, 148, 0.14));
 }
 
 .download {
@@ -258,11 +256,11 @@ button:focus-visible,
 }
 
 .download-icon {
-  width: 28px;
-  height: 28px;
+  width: 34px;
+  height: 34px;
   object-fit: contain;
   flex: none;
-  transform: scale(1.12);
+  transform: scale(1.25);
 }
 
 /* Hero Section with Volcano Parallax */
@@ -642,8 +640,7 @@ a.report-row:active {
   }
 
   .topbar {
-    min-height: 82px;
-    padding: 12px 28px;
+    min-height: 84px;
   }
 
   .results-heading {
@@ -652,7 +649,7 @@ a.report-row:active {
   }
 
   .brand-logo {
-    height: 44px;
+    height: 58px;
   }
 
   .report-list {
@@ -662,12 +659,12 @@ a.report-row:active {
 }
 
 @media (max-width: 359px) {
-  .topbar {
-    padding: 8px 14px;
-  }
-
   .results-heading {
     padding: 10px 14px;
+  }
+
+  .brand-logo {
+    height: 40px;
   }
 
   .download {

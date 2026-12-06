@@ -231,11 +231,11 @@ function startHeroMotion(spriteImg) {
     if (start === null) start = now;
     const elapsedSec = (now - start) / 1000;
 
-    // Scroll layers to the right (+x) so MC (flipped left) appears to walk left
+    // Scroll layers to the right (+x) without modulo wrap so repeat-x loops seamlessly forever
     for (const layer of layers) {
       const speed = Number(layer.dataset.speed) || 0;
       if (!speed) continue;
-      const posX = (elapsedSec * speed) % 2048;
+      const posX = elapsedSec * speed;
       layer.style.backgroundPosition = `${posX.toFixed(1)}px 100%`;
     }
 

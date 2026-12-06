@@ -141,7 +141,7 @@ button:focus-visible,
   background: radial-gradient(circle at 50% 35%, #3b1e78 0%, #1d0e42 62%, #100726 100%);
   transform: translateY(0);
   will-change: transform;
-  transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 620ms;
+  transition: transform 1050ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 1050ms;
 }
 
 .loader.is-done {
